@@ -1,153 +1,189 @@
-<title>شیرآلات کارون</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@300;400;600;800&display=swap">
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>شیرآلات شاهی | Shahi Faucets</title>
+<meta name="description" content="شیرآلات شاهی؛ ست کامل شیر روشویی، ظرفشویی، توالت و حمام در پنج مدل کارون، نگین، دنیل، برف و فلت. تهران، شریف‌آباد، شهرک صنعتی شنزار.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&family=Jost:wght@400;500;600&display=swap">
 <style>
-/* Layout: full-bleed dark hero with floating round controls, white editorial sections, red dot as the one accent, slide-in full menu */
+/* Shahi: black, white and gold. Dark hero, light editorial sections, gold as the single accent. */
 :root{
-  --bg:#f5f5f4; --surface:#ffffff; --ink:#18181b; --muted:#5d5d63; --line:#e1e1e0;
-  --red:#c4122f; --red-ink:#ffffff; --dark:#0e0e10; --dark2:#1b1b1f; --dark-ink:#f1f1f2; --water:#6cc9e6;
-  --f-disp:'Lalezar','Vazirmatn',system-ui,sans-serif; --f-body:'Vazirmatn',system-ui,sans-serif;
+  --bg:#f6f4ef; --surface:#ffffff; --ink:#141416; --muted:#5f5d58; --line:#e4dfd3;
+  --gold:#b8913f; --gold2:#d9b766; --gold-ink:#141416; --dark:#0c0c0d; --dark2:#18181a; --dark-ink:#f3f1ec;
+  --f-body:'Vazirmatn',system-ui,sans-serif; --f-lat:'Jost','Vazirmatn',sans-serif;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101012;--surface:#18181b;--ink:#f1f1f2;--muted:#a2a2a9;--line:#2c2c31;--red:#e0344f;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#101012;--surface:#18181b;--ink:#f1f1f2;--muted:#a2a2a9;--line:#2c2c31;--red:#e0344f;color-scheme:dark}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.8;margin:0;padding-block:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.85;margin:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1180px;margin:0 auto}
 h1,h2,h3{margin:0;font-weight:800;line-height:1.35;text-wrap:balance}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .full{margin-inline:calc(50% - 50vw);width:100vw}
-/* top bar over hero */
-.top{position:absolute;top:0;inset-inline:0;z-index:4;display:flex;justify-content:space-between;align-items:center;padding:calc(18px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-left,0px)) 0 max(16px,env(safe-area-inset-right,0px))}
-.brand{display:flex;align-items:baseline;gap:12px;color:#fff;text-decoration:none}
-.brand b{font-family:var(--f-disp);font-weight:400;font-size:38px;line-height:1}
-.brand span{font-size:13px;opacity:.75;border-inline-start:1px solid #ffffff55;padding-inline-start:12px}
+.lat{font-family:var(--f-lat);letter-spacing:.22em;text-transform:uppercase}
+/* top bar */
+.top{position:absolute;top:0;inset-inline:0;z-index:4;display:flex;justify-content:space-between;align-items:center;padding:calc(16px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-left,0px)) 0 max(16px,env(safe-area-inset-right,0px))}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.brand img{width:54px;height:54px}
+.brand b{font-weight:800;font-size:26px;line-height:1.1;display:block}
+.brand small{display:block;font-size:12px;color:var(--gold2)}
 .tools{display:flex;gap:8px}
-.rb{width:44px;height:44px;border-radius:50%;background:#fff;color:#111;border:0;display:grid;place-items:center;cursor:pointer;font:inherit;font-weight:800;font-size:13px}
+.rb{width:44px;height:44px;border-radius:50%;background:#fff;color:#111;border:0;display:grid;place-items:center;cursor:pointer;font:inherit;font-weight:700;font-size:13px}
 .rb svg{width:20px;height:20px}
-.rb:hover{background:var(--red);color:#fff}
+.rb:hover{background:var(--gold);color:#fff}
 /* hero */
-.hero{position:relative;background:radial-gradient(70% 90% at 30% 55%,#2a2a30 0,var(--dark) 70%);color:var(--dark-ink);min-height:620px;overflow:hidden;display:grid;align-items:center;padding-block:110px 70px}
-.hero .in{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;width:100%;max-width:1180px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
-.hero h1{font-size:clamp(34px,5.4vw,68px);font-weight:800}
-.hero p{max-width:44ch;opacity:.78;margin:14px 0 0}
-.hero .fx{display:grid;place-items:center;position:relative}
-.hero .fx svg.f{width:min(520px,100%);height:auto;filter:drop-shadow(0 30px 40px #000a)}
-.hi{width:min(500px,100%);aspect-ratio:1;object-fit:cover;border-radius:14px;box-shadow:0 30px 60px #000a}
-.pill{display:none;position:absolute;bottom:0;inset-inline-start:0;display:flex;gap:8px}
-.pill button{width:26px;height:26px;border-radius:50%;border:2px solid #fff3;cursor:pointer;padding:0}
-.pill button[aria-pressed="true"]{border-color:#fff}
-.go{position:absolute;bottom:26px;inset-inline-start:max(16px,env(safe-area-inset-right,0px));display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-size:15px}
-.go i{width:46px;height:46px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-style:normal;font-size:22px;transition:transform .2s}
-.go:hover i{transform:translateX(-4px)}
-.rail{position:absolute;inset-inline-end:max(10px,env(safe-area-inset-left,0px));top:50%;writing-mode:vertical-rl;font-size:12px;opacity:.55;letter-spacing:.08em;display:none}
-.drop{animation:fall 1.6s linear infinite}
-@keyframes rip{0%{transform:scale(1);opacity:.9}100%{transform:scale(11,6);opacity:0}}.rip{transform-box:fill-box;transform-origin:center;animation:rip 2.7s ease-out infinite}.strm{animation:flow 1.1s linear infinite}@keyframes flow{50%{opacity:.8}}
-@keyframes fall{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(120px);opacity:0}}
-@media(prefers-reduced-motion:reduce){.drop,.rip,.strm{animation:none}.go i{transition:none}}
+.hero{position:relative;background:radial-gradient(70% 90% at 30% 55%,#25221c 0,var(--dark) 70%);color:var(--dark-ink);min-height:640px;overflow:hidden;display:grid;align-items:center;padding-block:120px 80px}
+.hero .in{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;width:100%;max-width:1180px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+.hero .k{color:var(--gold2);font-size:14px;margin-bottom:10px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);font-weight:900}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p{max-width:46ch;opacity:.8;margin:16px 0 0}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.slides{position:relative;width:min(470px,100%);aspect-ratio:4/5;margin-inline:auto;border-radius:16px;overflow:hidden;box-shadow:0 30px 70px #000b;border:1px solid #ffffff1a}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}
+.slides img.on{opacity:1}
+.slides .cap{position:absolute;inset-inline:0;bottom:0;padding:40px 18px 14px;background:linear-gradient(transparent,#000c);font-weight:700;font-size:18px}
+.slides .cap small{display:block;font-weight:400;font-size:13px;color:var(--gold2)}
+.dots{display:flex;gap:7px;justify-content:center;margin-top:14px}
+.dots button{width:9px;height:9px;border-radius:50%;border:0;background:#ffffff40;padding:0;cursor:pointer}
+.dots button[aria-pressed="true"]{background:var(--gold2);width:24px;border-radius:9px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#fff;text-decoration:none;font-weight:700;padding:11px 26px;border-radius:8px;border:0;font-family:inherit;font-size:15px;cursor:pointer}
+.btn:hover{background:#a37f33}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+.btn.ghost:hover{background:#ffffff14}
 /* sections */
-section{padding-block:72px 0}
-.kick{display:flex;align-items:center;gap:10px;color:var(--red);font-weight:600;font-size:15px;margin-bottom:10px}
-.kick::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--red)}
-.sec-h{font-size:clamp(26px,3.6vw,40px);margin-bottom:16px}
-.about{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
-.about p{color:var(--muted);max-width:52ch}
-.btn{display:inline-block;background:var(--red);color:var(--red-ink);text-decoration:none;font-weight:600;padding:11px 28px;border-radius:6px;border:0;font-family:inherit;font-size:15px;cursor:pointer;margin-top:12px}
-.btn:hover{filter:brightness(1.1)}
+section{padding-block:80px 0}
+.kick{display:flex;align-items:center;gap:10px;color:var(--gold);font-weight:700;font-size:15px;margin-bottom:8px}
+.kick::before{content:"";width:26px;height:2px;background:var(--gold)}
+.sec-h{font-size:clamp(26px,3.6vw,40px);margin-bottom:14px}
+.lead{color:var(--muted);max-width:60ch;margin:0 0 26px}
+.about{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center}
+.about p{color:var(--muted);max-width:54ch}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.tile{border-radius:12px;background:var(--dark);aspect-ratio:3/4;overflow:hidden}
-.tile.rd{background:var(--red);transform:translateY(32px)}
-.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
-.cat .im{background:var(--dark);border-radius:14px;aspect-ratio:1/1.05;display:grid;place-items:center;overflow:hidden;margin-bottom:14px}
-.cat .im img{transition:transform .35s}
-.cat:hover .im img{transform:scale(1.07)}
-.cat h3{color:var(--red);font-size:18px}
-.cat p{color:var(--muted);font-size:14.5px;margin:4px 0 6px}
-.cat a{color:var(--red);text-decoration:none;font-weight:600;font-size:14px}
-/* cutaway */
-.cut{background:#fff;border-radius:16px;position:relative;aspect-ratio:16/9;max-height:560px;width:100%}
-:root:not([data-theme="light"]) .cutbg{}
-.cut{direction:rtl;background:#000;border:1px solid var(--line);overflow:hidden}
-.ci{position:absolute;inset:0;margin:auto;height:100%;width:auto;max-width:100%;object-fit:contain}
-.cl em{background:#fff;color:#18181b;border-color:#fff}.cl::before{background:#ffffffaa}
-.cl{position:absolute;display:flex;align-items:center;gap:8px;font-size:13px;white-space:nowrap}
-.cl{direction:rtl}.cl em{direction:var(--txt,rtl);unicode-bidi:isolate;font-style:normal;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:3px 14px}
-.cl em{order:0}.cl::before{content:"";order:1;height:1px;width:clamp(30px,9vw,130px);background:var(--muted)}.cl::after{content:"";order:2;width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 0 0 5px #c4122f33}
-.cl.r{flex-direction:row-reverse}
+.tile{border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:var(--dark)}
+.tile:nth-child(2){transform:translateY(34px)}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+/* collections */
+.cols{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.col{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;text-align:start;padding:0;font:inherit;color:inherit;display:flex;flex-direction:column}
+.col .im{aspect-ratio:4/5;overflow:hidden}
+.col .im img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.col:hover .im img{transform:scale(1.06)}
+.col .b{padding:12px 14px 14px}
+.col h3{font-size:18px}
+.col .sw{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13.5px}
+.col .sw i{width:14px;height:14px;border-radius:50%;border:1px solid #0002;display:inline-block}
+.col[aria-pressed="true"]{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
 /* catalog */
-.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
-.chips{display:flex;gap:8px;flex-wrap:wrap}
-.chips button{background:var(--surface);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:14px;padding:5px 18px;border-radius:99px;cursor:pointer}
-.chips button[aria-pressed="true"]{background:var(--red);color:#fff;border-color:var(--red)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
-.card .img{background:var(--dark);aspect-ratio:1/1;overflow:hidden}
-.card .img img,.tile img,.cat .im img,.menu .art img{width:100%;height:100%;object-fit:cover;display:block}
-.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.card h3{font-size:16.5px}
-.card .meta{color:var(--muted);font-size:13.5px;line-height:1.6}
-.card .row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:8px}
-.price{font-weight:800;font-variant-numeric:tabular-nums}
-.price small{font-weight:300;color:var(--muted)}
-.mini{display:flex;gap:6px}
-.mini button{width:20px;height:20px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0}
-.mini button[aria-pressed="true"]{border-color:var(--ink)}
-.order{font-size:14px;padding:6px 14px;border-radius:6px;background:var(--red);color:#fff;text-decoration:none;white-space:nowrap}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.chips button{background:var(--surface);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:14px;padding:5px 16px;border-radius:99px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chips button.soon[aria-pressed="true"]{background:var(--gold);border-color:var(--gold)}
+.chips .lbl{font-size:13px;color:var(--muted);align-self:center;margin-inline-end:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-top:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0;position:relative}
+.card .img{aspect-ratio:1/1;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 45%,#fff 0,#f1ede4 75%)}
+.card .img img{width:100%;height:100%;display:block;transition:opacity .35s}
+.card .img .cut{object-fit:contain;padding:12%}
+.card .img .room{position:absolute;inset:0;object-fit:cover;opacity:0}
+.card:hover .img .room,.card:focus-within .img .room{opacity:1}
+.card .img .soonimg{object-fit:cover}
+.card .body{padding:13px 15px 15px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h3{font-size:16px}
+.card .meta{color:var(--muted);font-size:13.5px;line-height:1.6;display:flex;align-items:center;gap:7px}
+.card .meta i{width:12px;height:12px;border-radius:50%;border:1px solid #0002;display:inline-block}
+.card .row{margin-top:auto;padding-top:10px}
+.order{display:block;text-align:center;font-size:14px;padding:8px 12px;border-radius:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}
+.order:hover{background:var(--gold)}
+.badge{position:absolute;top:10px;inset-inline-start:10px;background:var(--gold);color:#fff;font-size:12.5px;font-weight:700;padding:2px 12px;border-radius:99px;z-index:2}
+.card.soon .img img{filter:grayscale(.35) brightness(.8)}
+.hint{color:var(--muted);font-size:13.5px;margin:0}
+.dl{margin-top:22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--dark);color:var(--dark-ink);border-radius:14px;padding:18px 22px}
+.dl p{margin:0;flex:1;min-width:220px}
+/* videos */
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px;margin-top:14px}
+.vid{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.vid .pl{position:relative;aspect-ratio:9/16;background:#000;cursor:pointer;border:0;padding:0;display:block;width:100%}
+.vid .pl img,.vid video{width:100%;height:100%;object-fit:cover;display:block}
+.vid .pl::after{content:"";position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:#000a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%23fff'/%3E%3C/svg%3E") center/26px no-repeat;border:2px solid #fff8}
+.vid .b{padding:10px 12px 12px}
+.vid h3{font-size:15px;line-height:1.5}
+.vid span{font-size:12.5px;color:var(--gold);font-weight:600}
 /* service */
 .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
 .svc div{border-top:2px solid var(--ink);padding-top:14px}
-.svc b{display:block;font-size:34px;font-family:var(--f-disp);font-weight:400;color:var(--red);line-height:1.2}
+.svc b{display:block;font-size:26px;font-weight:800;color:var(--gold);line-height:1.3}
 .svc span{color:var(--muted);font-size:14.5px}
-.cta{background:var(--dark);color:var(--dark-ink);padding:56px max(16px,env(safe-area-inset-right,0px));margin-top:72px}
+.cta{background:var(--dark);color:var(--dark-ink);padding:56px max(16px,env(safe-area-inset-right,0px));margin-top:80px}
 .cta .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.cta h2{font-size:clamp(26px,3.6vw,38px)}.cta p{margin:6px 0 0;opacity:.75}
+.cta h2{font-size:clamp(26px,3.6vw,38px)}.cta p{margin:6px 0 0;opacity:.78}
+.cta .acts{display:flex;gap:10px;flex-wrap:wrap}
 .num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
-footer{background:var(--dark);color:#8f8f97;font-size:14px;padding:22px max(16px,env(safe-area-inset-right,0px)) calc(22px + env(safe-area-inset-bottom,0px));border-top:1px solid #ffffff14}
+.big{font-size:22px;font-weight:700;color:var(--gold2);opacity:1!important}
+footer{background:var(--dark);color:#8f8c85;font-size:14px;padding:22px max(16px,env(safe-area-inset-right,0px)) calc(22px + env(safe-area-inset-bottom,0px));border-top:1px solid #ffffff14}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 /* menu */
-.menu{position:fixed;inset:0;z-index:20;display:none;background:#0009}
+.menu{position:fixed;inset:0;z-index:20;display:none;background:#000a}
 .menu.open{display:flex}
-.menu .pn{width:min(440px,100%);background:#fafafa;color:#18181b;margin-inline-start:0;padding:calc(24px + env(safe-area-inset-top,0px)) 32px 24px;overflow-y:auto;display:flex;flex-direction:column;gap:2px}
-.menu .art{flex:1;background:var(--dark);display:grid;place-items:center}
-.menu .pn a{font-size:22px;font-weight:600;text-decoration:none;padding:6px 0;color:#18181b}
-.menu .pn a:hover{color:var(--red)}
-.menu .pn a.sub{font-size:17px;font-weight:400;padding-inline-start:16px;color:#55555b}
-.menu .x{align-self:flex-start;margin-bottom:12px;background:var(--red);color:#fff}
+.menu .pn{width:min(420px,100%);background:#faf8f3;color:#141416;padding:calc(24px + env(safe-area-inset-top,0px)) 32px 24px;overflow-y:auto;display:flex;flex-direction:column;gap:2px}
+.menu .art{flex:1;background:var(--dark);overflow:hidden}
+.menu .art img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.menu .pn a{font-size:21px;font-weight:700;text-decoration:none;padding:6px 0;color:#141416}
+.menu .pn a:hover{color:var(--gold)}
+.menu .pn a.sub{font-size:16.5px;font-weight:400;padding-inline-start:16px;color:#55534d}
+.menu .x{align-self:flex-start;margin-bottom:12px;background:var(--gold);color:#fff}
+/* video modal */
+.vm{position:fixed;inset:0;z-index:30;background:#000e;display:none;align-items:center;justify-content:center;padding:20px}
+.vm.open{display:flex}
+.vm video{max-height:88vh;max-width:100%;aspect-ratio:9/16;border-radius:12px;background:#000}
+.vm .rb{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));inset-inline-end:16px}
+@media(max-width:980px){.cols{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:760px){
-  .hero{padding-block:100px 96px;min-height:0}.hero .in{grid-template-columns:1fr}.about{grid-template-columns:1fr}
-  .brand span{display:none}.menu .art{display:none}.tile.rd{transform:none}
-  .cut{aspect-ratio:auto;height:460px}.cl em{font-size:11px;padding:1px 9px}.cl::before{width:10px}.cl{gap:5px}.cl::after{width:10px;height:10px}.cut svg{max-width:70%}
+  .hero{padding-block:104px 60px;min-height:0}.hero .in{grid-template-columns:1fr}.about{grid-template-columns:1fr}
+  .brand b{font-size:21px}.brand img{width:46px;height:46px}.menu .art{display:none}.tile:nth-child(2){transform:none}
+  .cols{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.vgrid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .card .body{padding:10px 11px 12px}.card h3{font-size:14.5px}
 }
+@media(prefers-reduced-motion:reduce){.slides img,.col .im img,.card .img img{transition:none}html{scroll-behavior:auto}}
 </style>
-
-<div class="full" style="position:relative">
+</head>
+<body>
+<div class="full" style="position:relative" id="top">
   <div class="top">
-    <a class="brand" href="#"><b data-t="brand"></b><span data-t="tag"></span></a>
+    <a class="brand" href="#top"><img src="img/logo.png" alt=""><span><b data-t="brand"></b><small data-t="tag"></small></span></a>
     <div class="tools">
       <button class="rb" id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h16"/></svg></button>
-      <button class="rb" id="langBtn" aria-label="Language">AR</button>
+      <button class="rb" id="langBtn" aria-label="Language">EN</button>
     </div>
   </div>
   <div class="hero">
     <div class="in">
       <div>
-        <h1 data-t="h1"></h1>
+        <div class="k" data-t="hk"></div>
+        <h1 id="h1"></h1>
         <p data-t="sub"></p>
+        <div class="acts"><a class="btn" href="#catalog" data-t="cta1"></a><a class="btn ghost" href="#videos" data-t="cta2"></a></div>
       </div>
-      <div class="fx"><div id="heroSvg"></div><div class="pill" id="heroSw" role="group"></div></div>
+      <div><div class="slides" id="slides"></div><div class="dots" id="dots" role="group"></div></div>
     </div>
-    <a class="go" href="#catalog"><i id="goA">←</i><span data-t="cta1"></span></a>
   </div>
 </div>
 
 <div class="menu" id="menu" aria-hidden="true">
   <div class="pn">
     <button class="rb x" id="menuX" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-    <a href="#top" data-m data-t="m0"></a><a href="#catalog" data-m data-t="m1"></a>
-    <a class="sub" href="#catalog" data-m data-f="basin" data-t="basin"></a><a class="sub" href="#catalog" data-m data-f="kitchen" data-t="kitchen"></a><a class="sub" href="#catalog" data-m data-f="bath" data-t="bath"></a><a class="sub" href="#catalog" data-m data-f="shower" data-t="shower"></a>
-    <a href="#tech" data-m data-t="m2"></a><a href="#service" data-m data-t="m3"></a><a href="#order" data-m data-t="m4"></a>
+    <a href="#top" data-m data-t="m0"></a>
+    <a href="#models" data-m data-t="m1"></a>
+    <a href="#catalog" data-m data-t="m2"></a>
+    <a class="sub" href="#catalog" data-m data-ty="basin" data-t="basin"></a><a class="sub" href="#catalog" data-m data-ty="sink" data-t="sink"></a><a class="sub" href="#catalog" data-m data-ty="toilet" data-t="toilet"></a><a class="sub" href="#catalog" data-m data-ty="bath" data-t="bath"></a><a class="sub" href="#catalog" data-m data-ty="soon" data-t="soon"></a>
+    <a href="#videos" data-m data-t="m3"></a>
+    <a href="#about" data-m data-t="m4"></a><a href="#order" data-m data-t="m5"></a>
   </div>
-  <div class="art" id="menuArt"></div>
+  <div class="art"><img src="img/gallery/negin-basin.webp" alt=""></div>
 </div>
 
 <main class="wrap">
@@ -157,27 +193,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="kick" data-t="k1"></div>
         <h2 class="sec-h" data-t="aH"></h2>
         <p data-t="aP"></p>
-        <a class="btn" href="#tech" data-t="aB"></a>
+        <a class="btn" href="docs/Shahi-Catalog.pdf" target="_blank" rel="noopener" data-t="pdf"></a>
       </div>
-      <div class="tiles"><div class="tile" id="t1"></div><div class="tile rd" id="t2"></div></div>
+      <div class="tiles"><div class="tile"><img src="img/gallery/daniel-sink.webp" alt="" loading="lazy"></div><div class="tile"><img src="img/gallery/barf-basin.webp" alt="" loading="lazy"></div></div>
     </div>
   </section>
 
-  <section id="cats">
+  <section id="models">
     <div class="kick" data-t="k2"></div>
-    <h2 class="sec-h" data-t="cH"></h2>
-    <div class="cats" id="catGrid"></div>
-  </section>
-
-  <section id="tech">
-    <div class="kick" data-t="k3"></div>
-    <h2 class="sec-h" data-t="tH"></h2>
-    <div class="cut" id="cut"></div>
+    <h2 class="sec-h" data-t="mH"></h2>
+    <p class="lead" data-t="mP"></p>
+    <div class="cols" id="cols"></div>
   </section>
 
   <section id="catalog">
-    <div class="head"><div><div class="kick" data-t="k4"></div><h2 class="sec-h" style="margin:0" data-t="catH"></h2></div><div class="chips" id="chips"></div></div>
+    <div class="kick" data-t="k3"></div>
+    <h2 class="sec-h" data-t="catH"></h2>
+    <div class="chips" id="chipsM"></div>
+    <div class="chips" id="chipsT"></div>
+    <p class="hint" id="hint"></p>
     <div class="grid" id="grid"></div>
+    <div class="dl"><p data-t="dlP"></p><a class="btn" href="docs/Shahi-Catalog.pdf" target="_blank" rel="noopener" data-t="pdf"></a></div>
+  </section>
+
+  <section id="videos">
+    <div class="kick" data-t="k4"></div>
+    <h2 class="sec-h" data-t="vH"></h2>
+    <div class="chips" id="chipsV"></div>
+    <div class="vgrid" id="vgrid"></div>
   </section>
 
   <section id="service">
@@ -193,163 +236,130 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </main>
 
 <div class="cta full" id="order"><div class="wrap">
-  <div><h2 data-t="ctaH"></h2><p data-t="ctaP"></p><p data-t="addr"></p><p class="num" style="font-size:20px;font-weight:600;opacity:1">0912 870 3744</p></div>
-  <a class="btn" style="margin:0" id="waMain" href="#" target="_blank" rel="noopener" data-t="ctaB"></a>
+  <div><h2 data-t="ctaH"></h2><p data-t="ctaP"></p><p data-t="addr"></p><p class="num big">0912 870 3744</p></div>
+  <div class="acts"><a class="btn" id="waMain" href="#" target="_blank" rel="noopener" data-t="ctaB"></a><a class="btn ghost" href="tel:+989128703744" data-t="call"></a></div>
 </div></div>
 <footer class="full"><div class="wrap"><span data-t="foot1"></span><span data-t="foot2"></span></div></footer>
 
-<script>
-const FIN={
-  chrome:{n:{fa:'کروم',ar:'كروم',en:'Chrome'},a:'#f4f8fa',b:'#aebcc3',c:'#5d6e76'},
-  black:{n:{fa:'مشکی مات',ar:'أسود مطفي',en:'Matte black'},a:'#8a9196',b:'#454b4f',c:'#1c1f21'},
-  gold:{n:{fa:'طلایی',ar:'ذهبي',en:'Gold'},a:'#ffe9a8',b:'#d9a93e',c:'#8a6217'},
-  nickel:{n:{fa:'نیکل ساتن',ar:'نيكل ساتان',en:'Satin nickel'},a:'#e3ddd1',b:'#a89f8e',c:'#625b4c'}
-};
-const FK=Object.keys(FIN);
-let uid=0;
-function paint(f){const id='g'+(uid++);const F=FIN[f];
-  return {id,defs:`<linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="${F.c}"/><stop offset=".35" stop-color="${F.a}"/><stop offset=".7" stop-color="${F.b}"/><stop offset="1" stop-color="${F.c}"/></linearGradient>`,fill:`url(#${id})`}}
-/* each drawing: viewBox 200x200, water optional */
-function faucet(type,f,water){
-  const p=paint(f);const g=p.fill;let s='';
-  const drops=(x,y,n=3)=>water?Array.from({length:n},(_,i)=>`<ellipse class="drop" style="animation-delay:${i*.5}s" cx="${x}" cy="${y}" rx="3" ry="5" fill="var(--water)"/>`).join(''):'';
-  if(type==='basin'){
-    s=`<rect x="70" y="150" width="60" height="16" rx="4" fill="${g}"/><rect x="82" y="80" width="36" height="72" rx="8" fill="${g}"/>
-    <path d="M82 84 Q82 52 118 50 L150 50 Q158 50 158 58 L158 64 Q158 70 150 70 L120 70 L118 84Z" fill="${g}"/>
-    <rect x="144" y="68" width="14" height="10" rx="3" fill="${g}"/><rect x="58" y="62" width="40" height="9" rx="4.5" fill="${g}" transform="rotate(-18 78 66)"/>${drops(151,86)}`;
-  }else if(type==='kitchen'){
-    s=`<rect x="56" y="156" width="68" height="14" rx="4" fill="${g}"/><rect x="76" y="86" width="28" height="72" rx="8" fill="${g}"/>
-    <path d="M90 92 V50 Q90 22 120 22 Q150 22 150 50 V64" fill="none" stroke="${g}" stroke-width="20" stroke-linecap="round"/>
-    <rect x="140" y="62" width="20" height="14" rx="4" fill="${g}"/><rect x="44" y="76" width="44" height="9" rx="4.5" fill="${g}" transform="rotate(-24 66 80)"/>${drops(150,92,3)}`;
-  }else if(type==='rain'){
-    s=`<rect x="30" y="20" width="22" height="160" rx="6" fill="${g}"/><rect x="48" y="30" width="80" height="14" rx="6" fill="${g}"/>
-    <ellipse cx="140" cy="52" rx="48" ry="12" fill="${g}"/><ellipse cx="140" cy="49" rx="44" ry="8" fill="${g}" opacity=".7"/>
-    ${water?[104,122,140,158,176].map((x,i)=>`<line class="drop" style="animation-delay:${i*.28}s" x1="${x}" y1="66" x2="${x-2}" y2="76" stroke="var(--water)" stroke-width="2.5" stroke-linecap="round"/>`).join(''):''}`;
-  }else if(type==='wall'){
-    s=`<rect x="20" y="40" width="160" height="14" rx="7" fill="${g}"/><circle cx="52" cy="47" r="22" fill="${g}"/><circle cx="148" cy="47" r="22" fill="${g}"/>
-    <circle cx="52" cy="47" r="9" fill="${FIN[f].c}" opacity=".55"/><circle cx="148" cy="47" r="9" fill="${FIN[f].c}" opacity=".55"/>
-    <path d="M100 54 V92 Q100 112 118 112 H132" fill="none" stroke="${g}" stroke-width="16" stroke-linecap="round"/>${drops(134,126,3)}`;
-  }else{ /* hand */
-    s=`<rect x="26" y="100" width="40" height="14" rx="7" fill="${g}"/><circle cx="34" cy="107" r="14" fill="${g}"/>
-    <path d="M60 107 H100 Q124 107 124 128 V152" fill="none" stroke="${FIN[f].c}" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 7"/>
-    <path d="M60 107 H100 Q124 107 124 128 V152" fill="none" stroke="${g}" stroke-width="5" stroke-linecap="round" opacity=".9"/>
-    <rect x="116" y="24" width="16" height="70" rx="8" fill="${g}" transform="rotate(12 124 60)"/><ellipse cx="142" cy="24" rx="30" ry="9" fill="${g}" transform="rotate(12 142 24)"/>
-    <rect x="30" y="70" width="8" height="30" rx="3" fill="${g}"/>`;
-  }
-  return `<svg class="f" viewBox="0 0 200 200" role="img" aria-hidden="true"><defs>${p.defs}</defs>${s}</svg>`;
-}
+<div class="vm" id="vm" aria-hidden="true"><button class="rb" id="vmX" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><video id="vmV" controls playsinline></video></div>
 
-function scene(f){
-  const fx=faucet('basin',f,false).replace('<svg class="f" viewBox="0 0 200 200"','<svg x="60" y="0" width="280" height="280" viewBox="0 0 200 200"');
-  return `<svg class="f" viewBox="40 0 460 380" role="img" aria-hidden="true">
-  <defs><radialGradient id="glow" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#6cc9e6" stop-opacity=".28"/><stop offset="1" stop-color="#6cc9e6" stop-opacity="0"/></radialGradient>
-  <linearGradient id="stream" x1="0" x2="1"><stop offset="0" stop-color="#6cc9e6" stop-opacity=".25"/><stop offset=".5" stop-color="#d6f3fb" stop-opacity=".95"/><stop offset="1" stop-color="#6cc9e6" stop-opacity=".25"/></linearGradient>
-  <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#46464d"/><stop offset="1" stop-color="#1a1a1e"/></linearGradient></defs>
-  <ellipse cx="270" cy="250" rx="190" ry="170" fill="url(#glow)"/>
-  <path d="M60 318 Q60 372 270 372 Q480 372 480 318 Z" fill="url(#stone)" transform="translate(-60 0) scale(1)"/>
-  <ellipse cx="270" cy="318" rx="210" ry="30" fill="#2c2c32"/>
-  <ellipse cx="270" cy="318" rx="188" ry="23" fill="#0f2a33"/>
-  ${fx}
-  <rect x="265" y="108" width="9" height="206" rx="4" fill="url(#stream)" class="strm"/>
-  <g fill="none" stroke="#bfeaf7" stroke-width="1.6">
-   <ellipse class="rip" cx="270" cy="316" rx="10" ry="3"/><ellipse class="rip" style="animation-delay:.9s" cx="270" cy="316" rx="10" ry="3"/><ellipse class="rip" style="animation-delay:1.8s" cx="270" cy="316" rx="10" ry="3"/></g>
-  </svg>`}
-function cutaway(){
-  const g='ctg';
-  return `<svg viewBox="30 20 200 280" role="img" aria-hidden="true"><defs>
-  <linearGradient id="${g}" x1="0" x2="1"><stop offset="0" stop-color="#7a5413"/><stop offset=".35" stop-color="#f1cf72"/><stop offset=".7" stop-color="#c8962f"/><stop offset="1" stop-color="#6e4a10"/></linearGradient>
-  <linearGradient id="${g}b" x1="0" x2="1"><stop offset="0" stop-color="#1c2a4a"/><stop offset=".4" stop-color="#3b5488"/><stop offset="1" stop-color="#14203a"/></linearGradient></defs>
-  <path d="M88 130 V76 Q88 42 128 42 H176 Q206 42 206 72 V88" fill="none" stroke="url(#${g}b)" stroke-width="36"/>
-  <path d="M88 130 V76 Q88 42 128 42 H176 Q206 42 206 72 V84" fill="none" stroke="#0c1530" stroke-opacity=".55" stroke-width="12"/>
-  <rect x="193" y="96" width="26" height="14" rx="3" fill="#cfd3d6"/>
-  <path d="M58 118 H118 L126 258 H54 Z" fill="url(#${g})"/>
-  <rect x="40" y="256" width="104" height="14" rx="4" fill="url(#${g})"/><rect x="58" y="270" width="68" height="22" rx="3" fill="url(#${g})"/>
-  <rect x="70" y="132" width="36" height="104" rx="4" fill="#e2e2e5" stroke="#7d7d84" stroke-width="2"/>
-  <g stroke="#7d7d84" stroke-width="1.5">${[148,162,176,190,204,218].map(y=>`<line x1="70" x2="106" y1="${y}" y2="${y}"/>`).join('')}</g>
-  <rect x="78" y="238" width="20" height="16" fill="#9aa0a6"/>
-  <rect x="85" y="100" width="6" height="34" rx="3" fill="#cfd3d6"/>
-  </svg>`}
-const P=[
- {id:1,t:'basin',cat:'basin',fa:'شیر روشویی تک‌اهرم «ویدا»',ar:'خلاط مغسلة «فيدا» بذراع واحد',mfa:'بدنه برنجی · کارتریج سرامیکی ۳۵ میلی‌متر',mar:'جسم نحاسي · خرطوشة سيراميك ٣٥ ملم',price:1700000,f:'chrome'},
- {id:2,t:'basin',cat:'basin',fa:'شیر روشویی بلند «آرام»',ar:'خلاط مغسلة طويل «آرام»',mfa:'ارتفاع ۲۴ سانتی‌متر برای روشویی کاسه‌ای',mar:'ارتفاع ٢٤ سم للمغسلة الوعائية',price:2400000,f:'black'},
- {id:3,t:'kitchen',cat:'kitchen',fa:'شیر ظرفشویی گردن‌غازی «سیما»',ar:'خلاط مجلى عنق الإوزة «سيما»',mfa:'گردش ۳۶۰ درجه · آبفشان فنری',mar:'دوران ٣٦٠ درجة · رشاش زنبركي',price:2900000,f:'nickel'},
- {id:4,t:'kitchen',cat:'kitchen',fa:'شیر ظرفشویی «کاسپین» طلایی',ar:'خلاط مجلى «قزوين» ذهبي',mfa:'روکش PVD ضدخش',mar:'طلاء PVD مقاوم للخدش',price:4200000,f:'gold'},
- {id:5,t:'rain',cat:'shower',fa:'دوش سقفی بارانی «باران»',ar:'دش مطري علوي «باران»',mfa:'سر دوش ۳۰ سانتی‌متر · بازوی دیواری',mar:'رأس ٣٠ سم · ذراع جداري',price:3500000,f:'chrome'},
- {id:6,t:'rain',cat:'shower',fa:'ست دوش سقفی مشکی «نورا»',ar:'طقم دش مطري أسود «نورا»',mfa:'سر دوش ۲۵ سانتی‌متر · ضدرسوب',mar:'رأس ٢٥ سم · مضاد للترسبات',price:4600000,f:'black'},
- {id:7,t:'wall',cat:'bath',fa:'شیر حمام دیواری «رودآب»',ar:'خلاط حمام جداري «رودآب»',mfa:'دو شیر کنترل · فاصله نصب ۱۵ سانتی‌متر',mar:'مقبضان للتحكم · مسافة التركيب ١٥ سم',price:3200000,f:'chrome'},
- {id:8,t:'hand',cat:'shower',fa:'دوش دستی با شلنگ «سفیر»',ar:'دش يدوي مع خرطوم «سفير»',mfa:'شلنگ ضدپیچش ۱٫۵ متر · سه حالت آبفشان',mar:'خرطوم ١٫٥ م مضاد للالتواء · ثلاثة أوضاع',price:1300000,f:'nickel'}
+<script>
+const MODELS=[
+ {id:'karoon',fa:'کارون',en:'Karoon',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'کلاسیک و منحنی',den:'Classic, softly curved'},
+ {id:'negin',fa:'نگین',en:'Negin',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'دستهٔ گنبدی، لوکس',den:'Dome handle, luxurious'},
+ {id:'daniel',fa:'دنیل',en:'Daniel',cfa:'مشکی مات',cen:'Matte black',sw:'linear-gradient(135deg,#55575c,#1c1d20 60%,#0b0b0c)',dfa:'مدرن با خطوط صاف',den:'Modern, clean lines'},
+ {id:'barf',fa:'برف',en:'Barf',cfa:'سفید و کروم',cen:'White & chrome',sw:'linear-gradient(135deg,#ffffff,#eceff1 55%,#b9c3c8)',dfa:'روشن و مینیمال',den:'Bright and minimal'},
+ {id:'flat',fa:'فلت',en:'Flat',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'زاویه‌دار و هندسی',den:'Angular and geometric'}
+];
+const TYPES=[{id:'basin',fa:'شیر روشویی',en:'Basin mixer'},{id:'sink',fa:'شیر ظرفشویی',en:'Kitchen mixer'},{id:'toilet',fa:'شیر توالت',en:'Toilet mixer'},{id:'bath',fa:'شیر حمام',en:'Bath mixer'}];
+const P=[];MODELS.forEach(m=>TYPES.forEach(t=>P.push({m,t,id:m.id+'-'+t.id})));
+const SOON=[
+ {img:'img/p4.jpg',fa:'شیر ظرفشویی طلایی',en:'Gold kitchen mixer',mfa:'رنگ طلایی',men:'Gold finish'},
+ {img:'img/p5.jpg',fa:'دوش سقفی بارانی',en:'Rain shower',mfa:'کروم',men:'Chrome'},
+ {img:'img/p6.jpg',fa:'ست دوش سقفی مشکی',en:'Black rain shower set',mfa:'مشکی مات',men:'Matte black'},
+ {img:'img/p8.jpg',fa:'دوش دستی با شلنگ',en:'Hand shower with hose',mfa:'نیکل',men:'Nickel'}
+];
+const VIDS=[
+ {f:'Shahi-Reel-Karoon',c:'products',fa:'ست کامل مدل کارون',en:'Karoon full set'},
+ {f:'Shahi-Reel-Negin',c:'products',fa:'ست کامل مدل نگین',en:'Negin full set'},
+ {f:'Shahi-Reel-Daniel',c:'products',fa:'ست کامل مدل دنیل',en:'Daniel full set'},
+ {f:'Shahi-Reel-Barf',c:'products',fa:'ست کامل مدل برف',en:'Barf full set'},
+ {f:'Shahi-Reel-Flat',c:'products',fa:'ست کامل مدل فلت',en:'Flat full set'},
+ {f:'Reel01-Quality-Checklist',c:'edu',fa:'قبل از خرید شیرآلات این ۵ مورد را چک کنید',en:'5 checks before buying a faucet'},
+ {f:'Reel04-Low-Pressure-Aerator',c:'edu',fa:'فشار آب کم شده؟ سرشیر را تمیز کنید',en:'Low water pressure? Clean the aerator'},
+ {f:'Reel05-Spout-Leak-Oring',c:'edu',fa:'آب از زیر علمک ظرفشویی می‌آید؟',en:'Leak under the kitchen spout?'},
+ {f:'Reel06-Shutoff-Valve-Do-Dont',c:'edu',fa:'شیر پیسوار: درست و اشتباه',en:'Shut-off valves: do and don\'t'},
+ {f:'Reel02-Three-Models',c:'intro',fa:'۳ مدل، ۳ سلیقه',en:'3 models, 3 styles'},
+ {f:'Reel03-Chrome-vs-Black',c:'intro',fa:'کروم یا مشکی مات؟',en:'Chrome or matte black?'}
 ];
 const T={
- fa:{brand:'شیرآلات کارون',tag:'جزئیات، آب را نگه می‌دارند',
-  h1:'شیرآلاتی که سال‌ها آب‌بندی می‌مانند',sub:'شیر روشویی، ظرفشویی، دوش و حمام با بدنه برنجی و کارتریج سرامیکی. رنگ را انتخاب کنید و سفارش را مستقیم در واتساب بدهید.',
-  cta1:'مشاهده محصولات',m0:'صفحه اصلی',m1:'محصولات',m2:'فناوری',m3:'خدمات پس از فروش',m4:'سفارش و تماس',
-  k1:'درباره شیرآلات کارون',aH:'از ریخته‌گری برنج تا شیری که دست شما می‌گیرد',aP:'ما شیرآلات ساختمانی را با بدنه برنجی ریخته‌گری شده و کارتریج سرامیکی عرضه می‌کنیم. هر مدل در چهار رنگ موجود است و مستقیم از کارخانه در تهران به سراسر ایران ارسال می‌شود.',aB:'ساختار داخلی شیر',
-  k2:'دسته‌بندی',cH:'برای هر فضا یک شیر',
-  c1:'شیرآلات روشویی',c1p:'تک‌اهرم، بلند و کوتاه برای روشویی کاسه‌ای و توکار.',c2:'شیرآلات ظرفشویی',c2p:'گردن‌غازی با گردش ۳۶۰ درجه و آبفشان.',c3:'شیرآلات حمام',c3p:'دیواری با دو کنترل و ست دوش کامل.',c4:'علم دوش',c4p:'دوش سقفی بارانی و دوش دستی.',
-  k3:'فناوری',tH:'درون یک شیر شیرآلات کارون',
-  l1:'کارتریج سرامیکی ۳۵ میلی‌متر',l2:'بدنه برنجی ریخته‌گری',l3:'هواده کاهش مصرف آب',l4:'روکش PVD ضدخش',l5:'نصب سریع و آسان',
-  k4:'کاتالوگ',catH:'محصولات',all:'همه',basin:'روشویی',kitchen:'ظرفشویی',shower:'دوش',bath:'حمام',unit:'تومان',order:'سفارش',
-  k5:'خدمات',sH:'بعد از خرید هم کنار شما هستیم',
-  s1a:'گارانتی ۵ ساله',s1b:'روی نشتی و کارتریج',s2a:'۴ رنگ',s2b:'کروم، مشکی مات، طلایی، نیکل ساتن',s3a:'ارسال به سراسر ایران',s3b:'مستقیم از کارخانه شهرک صنعتی شنزار',s4a:'کارتریج یدکی',s4b:'همیشه در انبار کارخانه موجود است',
-  ctaH:'مدل مناسب را پیدا نکردید؟',ctaP:'عکس یا ابعاد سینک و روشویی را بفرستید. مدل مناسب را همان روز پیشنهاد می‌دهیم.',addr:'آدرس کارخانه: تهران، شریف‌آباد، شهرک صنعتی شنزار',ctaB:'پیام در واتساب',
-  foot1:'شیرآلات کارون · تهران، شریف‌آباد، شهرک صنعتی شنزار',foot2:'نمونه آزمایشی. قیمت‌ها نمایشی است.',
-  wa:'سلام، می‌خواهم این مدل را سفارش بدهم: ',waG:'سلام، درباره شیرآلات سؤال دارم.',lb:'EN',arrow:'←'},
- en:{brand:'Karoon Faucets',tag:'Details keep the water in',
-  h1:'Faucets that stay watertight for years',sub:'Basin, kitchen, shower and bath fittings with a brass body and ceramic cartridge. Pick your finish and order straight on WhatsApp.',
-  cta1:'View products',m0:'Home',m1:'Products',m2:'Technology',m3:'After-sales service',m4:'Order & contact',
-  k1:'About Karoon',aH:'From cast brass to a faucet you can feel in your hand',aP:'We make building faucets with a cast brass body and ceramic cartridge. Every model comes in four finishes and ships straight from our Tehran factory across Iran.',aB:'Inside a faucet',
-  k2:'Categories',cH:'A faucet for every space',
-  c1:'Basin faucets',c1p:'Single-lever, tall and short, for vessel and built-in basins.',c2:'Kitchen faucets',c2p:'Gooseneck with 360° swivel and pull-down spray.',c3:'Bath faucets',c3p:'Wall-mounted with two controls and full shower sets.',c4:'Showers',c4p:'Rain showers and handheld showers.',
-  k3:'Technology',tH:'Inside a Karoon faucet',
-  l1:'35 mm ceramic cartridge',l2:'Cast brass body',l3:'Water-saving aerator',l4:'Scratch-resistant PVD finish',l5:'Quick, easy installation',
-  k4:'Catalog',catH:'Products',all:'All',basin:'Basin',kitchen:'Kitchen',shower:'Shower',bath:'Bath',unit:'Toman',order:'Order',
-  k5:'Service',sH:'We stay with you after the purchase',
-  s1a:'5-year warranty',s1b:'On leaks and cartridge',s2a:'4 finishes',s2b:'Chrome, matte black, gold, satin nickel',s3a:'Shipping across Iran',s3b:'Direct from our Shenzar industrial town factory',s4a:'Spare cartridges',s4b:'Always in stock at the factory',
-  ctaH:"Can't find the right model?",ctaP:'Send a photo or the dimensions of your sink or basin. We will suggest a model the same day.',ctaB:'Message on WhatsApp',addr:'Factory: Shenzar Industrial Town, Sharif Abad, Tehran',
-  foot1:'Karoon Faucets · Shenzar Industrial Town, Sharif Abad, Tehran',foot2:'Demo site. Prices are for display only.',
-  wa:'Hello, I would like to order this model: ',waG:'Hello, I have a question about your faucets.',lb:'FA',arrow:'→'}
+ fa:{brand:'شیرآلات شاهی',tag:'شکوه در جزئیات',hk:'تولیدکنندهٔ شیرآلات ساختمانی · تهران',h1:'شکوه در <em>جزئیات</em>',
+  sub:'پنج مدل با ست کامل شیر روشویی، ظرفشویی، توالت و حمام. مدل و رنگ را انتخاب کنید و برای قیمت و سفارش در واتساب پیام بدهید.',
+  cta1:'مشاهده محصولات',cta2:'ویدیوها',m0:'صفحه اصلی',m1:'مدل‌ها',m2:'محصولات',m3:'ویدیوها',m4:'درباره ما',m5:'سفارش و تماس',
+  k1:'دربارهٔ شیرآلات شاهی',aH:'یک ست، یک طراحی، برای همهٔ خانه',aP:'شیرآلات شاهی در شهرک صنعتی شنزار تهران فعالیت می‌کند. هر مدل ما یک ست کامل است: شیر روشویی، ظرفشویی، توالت و حمام با یک طراحی و یک رنگ، تا سرویس بهداشتی، حمام و آشپزخانه با هم هماهنگ باشند.',pdf:'دانلود کاتالوگ PDF',
+  k2:'مدل‌ها',mH:'پنج مدل، پنج سلیقه',mP:'روی هر مدل بزنید تا همهٔ اجزای ستش را ببینید.',
+  k3:'کاتالوگ',catH:'محصولات',lm:'مدل:',lt:'نوع:',allM:'همه مدل‌ها',all:'همه',basin:'روشویی',sink:'ظرفشویی',toilet:'توالت',bath:'حمام',soon:'به‌زودی',
+  hint:'نشانگر را روی عکس ببرید (یا لمس کنید) تا شیر را در فضای واقعی ببینید.',hintSoon:'این محصولات به‌زودی به سبد شاهی اضافه می‌شوند. برای اطلاع از موجودی پیام بدهید.',
+  set:'ست',ask:'استعلام قیمت',notify:'خبرم کنید',soonB:'به‌زودی',dlP:'کاتالوگ کامل پنج مدل را دانلود کنید و برای همکار یا مشتری‌تان بفرستید.',
+  k4:'ویدیوها',vH:'ویدیوهای شاهی',allV:'همه',products:'محصولات',edu:'آموزشی',intro:'معرفی و مقایسه',
+  k5:'چرا شاهی',sH:'خرید مستقیم از کارخانه',
+  s1a:'۵ مدل',s1b:'کارون، نگین، دنیل، برف و فلت',s2a:'ست کامل',s2b:'روشویی، ظرفشویی، توالت و حمام با یک طراحی',s3a:'مستقیم از کارخانه',s3b:'تهران، شریف‌آباد، شهرک صنعتی شنزار',s4a:'مشاورهٔ انتخاب',s4b:'عکس فضایتان را بفرستید تا مدل مناسب را پیشنهاد بدهیم',
+  ctaH:'برای قیمت و ثبت سفارش',ctaP:'در واتساب پیام بدهید یا تماس بگیرید. مدل و رنگ مورد نظرتان را بگویید.',addr:'آدرس: تهران، شریف‌آباد، شهرک صنعتی شنزار',ctaB:'پیام در واتساب',call:'تماس تلفنی',
+  foot1:'شیرآلات شاهی · تهران، شریف‌آباد، شهرک صنعتی شنزار',foot2:'۰۹۱۲۸۷۰۳۷۴۴',
+  wa:'سلام، قیمت این محصول را می‌خواهم: ',waS:'سلام، لطفاً وقتی این محصول موجود شد خبرم کنید: ',waG:'سلام، دربارهٔ شیرآلات شاهی سؤال دارم.',lb:'EN',model:'مدل'},
+ en:{brand:'Shahi Faucets',tag:'Glory in the details',hk:'Building faucet manufacturer · Tehran',h1:'Glory in the <em>details</em>',
+  sub:'Five models, each a full set of basin, kitchen, toilet and bath mixers. Pick a model and finish, then message us on WhatsApp for prices and orders.',
+  cta1:'View products',cta2:'Videos',m0:'Home',m1:'Models',m2:'Products',m3:'Videos',m4:'About',m5:'Order & contact',
+  k1:'About Shahi',aH:'One set, one design, for the whole home',aP:'Shahi Faucets is based in Shenzar Industrial Town, Tehran. Every model is a full set: basin, kitchen, toilet and bath mixers in one design and one finish, so your WC, bathroom and kitchen match.',pdf:'Download catalog PDF',
+  k2:'Models',mH:'Five models, five styles',mP:'Tap a model to see every piece of its set.',
+  k3:'Catalog',catH:'Products',lm:'Model:',lt:'Type:',allM:'All models',all:'All',basin:'Basin',sink:'Kitchen',toilet:'Toilet',bath:'Bath',soon:'Coming soon',
+  hint:'Hover (or tap) a picture to see the faucet installed in a real room.',hintSoon:'These products are coming soon to Shahi. Message us to hear when they are available.',
+  set:'set',ask:'Ask for price',notify:'Notify me',soonB:'Coming soon',dlP:'Download the full catalog of all five models to share with a colleague or client.',
+  k4:'Videos',vH:'Shahi videos',allV:'All',products:'Products',edu:'Tutorials',intro:'Intro & comparison',
+  k5:'Why Shahi',sH:'Buy direct from the factory',
+  s1a:'5 models',s1b:'Karoon, Negin, Daniel, Barf and Flat',s2a:'Full sets',s2b:'Basin, kitchen, toilet and bath in one design',s3a:'Factory direct',s3b:'Shenzar Industrial Town, Sharif Abad, Tehran',s4a:'Help choosing',s4b:'Send a photo of your space and we will suggest a model',
+  ctaH:'Prices and orders',ctaP:'Message us on WhatsApp or call. Tell us the model and finish you want.',addr:'Address: Shenzar Industrial Town, Sharif Abad, Tehran',ctaB:'Message on WhatsApp',call:'Call us',
+  foot1:'Shahi Faucets · Shenzar Industrial Town, Sharif Abad, Tehran',foot2:'+98 912 870 3744',
+  wa:'Hello, I would like the price of: ',waS:'Hello, please let me know when this is available: ',waG:'Hello, I have a question about Shahi faucets.',lb:'FA',model:'model'}
 };
-const EN_P={1:['Vida single-lever basin faucet','Brass body · 35 mm ceramic cartridge'],2:['Aram tall basin faucet','24 cm tall, for vessel basins'],3:['Sima gooseneck kitchen faucet','360° swivel · pull-down spray'],4:['Caspian gold kitchen faucet','Scratch-resistant PVD finish'],5:['Baran rain shower','30 cm head · wall arm'],6:['Nora black rain shower set','25 cm head · limescale-resistant'],7:['Roodab wall-mounted bath mixer','Two controls · 15 cm centres'],8:['Safir handheld shower with hose','1.5 m anti-twist hose · three spray modes']};
-P.forEach(p=>{p.en=EN_P[p.id][0];p.men=EN_P[p.id][1]});
 const WA='989128703744';
-let lang='fa',cat='all',heroFin='chrome';const pf={};
+let lang='fa',fm='all',ft='all',fv='all',slide=0;
 const $=s=>document.querySelector(s);
-const fmt=n=>n.toLocaleString(lang==='fa'?'fa-IR':'en-US');
-function sw(box,cur,on){box.innerHTML='';FK.forEach(k=>{const b=document.createElement('button');const F=FIN[k];b.style.background=`linear-gradient(135deg,${F.a},${F.b} 55%,${F.c})`;b.setAttribute('aria-pressed',k===cur);b.setAttribute('aria-label',F.n[lang]);b.title=F.n[lang];b.onclick=()=>on(k);box.appendChild(b)})}
+const wa=txt=>'https://wa.me/'+WA+'?text='+encodeURIComponent(txt);
+function chips(box,items,cur,on,label){box.innerHTML=label?`<span class="lbl">${label}</span>`:'';items.forEach(([k,txt,cls])=>{const b=document.createElement('button');b.textContent=txt;if(cls)b.className=cls;b.setAttribute('aria-pressed',k===cur);b.onclick=()=>on(k);box.appendChild(b)})}
+function pname(p){return lang==='fa'?`${p.t.fa} مدل ${p.m.fa}`:`${p.m.en} ${p.t.en.toLowerCase()}`}
 function render(){
-  const t=T[lang];document.documentElement.lang=lang;const dir=lang==='fa'?'rtl':'ltr';document.documentElement.dir=dir;document.documentElement.style.setProperty('--txt',dir);
+  const t=T[lang];const dir=lang==='fa'?'rtl':'ltr';document.documentElement.lang=lang;document.documentElement.dir=dir;
   document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);
-  $('#langBtn').textContent=t.lb;$('#goA').textContent=t.arrow;
-  $('#heroSvg').innerHTML='<img class="hi" src="img/hero.jpg" alt="">';
-  $('#t1').innerHTML='<img src="img/p4.jpg" alt="">';$('#t2').innerHTML='<img src="img/p6.jpg" alt="">';
-  $('#menuArt').innerHTML='<img src="img/p2.jpg" alt="">';
-  const cg=$('#catGrid');cg.innerHTML='';
-  [['basin','basin','chrome',1],['kitchen','kitchen','black',3],['wall','bath','nickel',7],['rain','shower','gold',5]].forEach((c,i)=>{
-    const d=document.createElement('div');d.className='cat';
-    d.innerHTML=`<div class="im"><img src="img/p${c[3]}.jpg" alt="" loading="lazy"></div><h3>${t['c'+(i+1)]}</h3><p>${t['c'+(i+1)+'p']}</p><a href="#catalog" data-go="${c[1]}">${t.cta1} ${t.arrow}</a>`;
-    d.querySelector('a').onclick=()=>{cat=c[1];render()};cg.appendChild(d)});
-  $('#cut').innerHTML='<img class="ci" src="img/cut.jpg" alt="">'+
-   `<div class="cl r" style="top:52%;inset-inline-end:4%"><em>${t.l3}</em></div>
-    <div class="cl" style="top:40%;inset-inline-start:4%"><em>${t.l1}</em></div>
-    <div class="cl" style="top:66%;inset-inline-start:4%"><em>${t.l2}</em></div>
-    <div class="cl r" style="top:22%;inset-inline-end:4%"><em>${t.l4}</em></div>
-    <div class="cl" style="top:84%;inset-inline-start:4%"><em>${t.l5}</em></div>`;
-  const ch=$('#chips');ch.innerHTML='';
-  ['all','basin','kitchen','shower','bath'].forEach(c=>{const b=document.createElement('button');b.textContent=t[c];b.setAttribute('aria-pressed',c===cat);b.onclick=()=>{cat=c;render()};ch.appendChild(b)});
+  $('#h1').innerHTML=t.h1;$('#langBtn').textContent=t.lb;
+  // hero slides
+  const sl=$('#slides');sl.innerHTML=MODELS.map((m,i)=>`<img src="img/gallery/${m.id}-basin.webp" alt="${t.basin} ${m[lang]}" class="${i===slide?'on':''}" ${i?'loading="lazy"':''}>`).join('')+`<div class="cap" id="cap"></div>`;
+  capt();
+  const d=$('#dots');d.innerHTML='';MODELS.forEach((m,i)=>{const b=document.createElement('button');b.setAttribute('aria-label',m[lang]);b.setAttribute('aria-pressed',i===slide);b.onclick=()=>go(i);d.appendChild(b)});
+  // models
+  const c=$('#cols');c.innerHTML='';MODELS.forEach(m=>{const b=document.createElement('button');b.className='col';b.setAttribute('aria-pressed',fm===m.id);
+    b.innerHTML=`<div class="im"><img src="img/gallery/${m.id}-basin.webp" alt="" loading="lazy"></div><div class="b"><h3>${t.model==='مدل'?'مدل '+m.fa:m.en}</h3><div class="sw"><i style="background:${m.sw}"></i>${lang==='fa'?m.cfa:m.cen}</div><div class="sw">${lang==='fa'?m.dfa:m.den}</div></div>`;
+    b.onclick=()=>{fm=fm===m.id?'all':m.id;if(ft==='soon')ft='all';render();$('#catalog').scrollIntoView()};c.appendChild(b)});
+  // chips
+  chips($('#chipsM'),[['all',t.allM],...MODELS.map(m=>[m.id,m[lang]])],fm,k=>{fm=k;if(ft==='soon')ft='all';render()},t.lm);
+  chips($('#chipsT'),[['all',t.all],...TYPES.map(x=>[x.id,t[x.id]]),['soon',t.soon,'soon']],ft,k=>{ft=k;if(k==='soon')fm='all';render()},t.lt);
+  $('#hint').textContent=ft==='soon'?t.hintSoon:t.hint;
+  // grid
   const g=$('#grid');g.innerHTML='';
-  P.filter(p=>cat==='all'||p.cat===cat).forEach(p=>{
-    const f=pf[p.id]||p.f;const el=document.createElement('article');el.className='card';
-    el.innerHTML=`<div class="img"><img src="img/p${p.id}.jpg" alt="${p[lang]}" loading="lazy"></div><div class="body"><h3>${p[lang]}</h3><div class="meta">${p['m'+lang]}</div><div class="mini"></div><div class="row"><span class="price">${fmt(p.price)} <small>${t.unit}</small></span><a class="order" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent(t.wa+p[lang]+' ('+FIN[f].n[lang]+')')}">${t.order}</a></div></div>`;
-    const m=el.querySelector('.mini');FK.forEach(k=>{const b=document.createElement('button');const F=FIN[k];b.style.background=`linear-gradient(135deg,${F.a},${F.b} 55%,${F.c})`;b.setAttribute('aria-pressed',k===f);b.setAttribute('aria-label',F.n[lang]);b.title=F.n[lang];b.onclick=()=>{pf[p.id]=k;render()};m.appendChild(b)});
-    g.appendChild(el)});
-  $('#waMain').href='https://wa.me/'+WA+'?text='+encodeURIComponent(t.waG);
+  if(ft==='soon'||(ft==='all'&&fm==='all')){}
+  if(ft!=='soon'){
+    P.filter(p=>(fm==='all'||p.m.id===fm)&&(ft==='all'||p.t.id===ft)).forEach(p=>{
+      const el=document.createElement('article');el.className='card';const n=pname(p);
+      el.innerHTML=`<div class="img" tabindex="0"><img class="cut" src="img/products/${p.id}.webp" alt="${n}" loading="lazy"><img class="room" src="img/gallery/${p.id}.webp" alt="" loading="lazy"></div><div class="body"><h3>${n}</h3><div class="meta"><i style="background:${p.m.sw}"></i>${lang==='fa'?p.m.cfa:p.m.cen} · ${t.set} ${p.m[lang]}</div><div class="row"><a class="order" target="_blank" rel="noopener" href="${wa(t.wa+n+' ('+(lang==='fa'?p.m.cfa:p.m.cen)+')')}">${t.ask}</a></div></div>`;
+      g.appendChild(el)});
+  }
+  if(ft==='soon'||(ft==='all'&&fm==='all')){
+    SOON.forEach(s=>{const el=document.createElement('article');el.className='card soon';
+      el.innerHTML=`<span class="badge">${t.soonB}</span><div class="img"><img class="soonimg" src="${s.img}" alt="${s[lang]}" loading="lazy"></div><div class="body"><h3>${s[lang]}</h3><div class="meta">${lang==='fa'?s.mfa:s.men}</div><div class="row"><a class="order" target="_blank" rel="noopener" href="${wa(t.waS+s[lang])}">${t.notify}</a></div></div>`;
+      g.appendChild(el)});
+  }
+  // videos
+  chips($('#chipsV'),[['all',t.allV],['products',t.products],['edu',t.edu],['intro',t.intro]],fv,k=>{fv=k;render()});
+  const vg=$('#vgrid');vg.innerHTML='';
+  VIDS.filter(v=>fv==='all'||v.c===fv).forEach(v=>{const el=document.createElement('article');el.className='vid';
+    el.innerHTML=`<button class="pl" aria-label="${v[lang]}"><img src="video/posters/${v.f}.jpg" alt="" loading="lazy"></button><div class="b"><span>${t[v.c]}</span><h3>${v[lang]}</h3></div>`;
+    el.querySelector('.pl').onclick=()=>play(v.f);vg.appendChild(el)});
+  $('#waMain').href=wa(t.waG);
 }
-const menu=$('#menu');
-const openM=o=>{menu.classList.toggle('open',o);menu.setAttribute('aria-hidden',!o)};
+function capt(){const m=MODELS[slide];const c=$('#cap');if(c)c.innerHTML=`${lang==='fa'?'مدل '+m.fa:m.en+' model'}<small>${lang==='fa'?m.cfa:m.cen}</small>`}
+function go(i){slide=(i+MODELS.length)%MODELS.length;document.querySelectorAll('#slides img').forEach((im,k)=>im.classList.toggle('on',k===slide));document.querySelectorAll('#dots button').forEach((b,k)=>b.setAttribute('aria-pressed',k===slide));capt()}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>go(slide+1),4200);
+const vm=$('#vm'),vv=$('#vmV');
+function play(f){vv.src='video/'+f+'.mp4';vv.poster='video/posters/'+f+'.jpg';vm.classList.add('open');vm.setAttribute('aria-hidden','false');vv.play().catch(()=>{})}
+function stop(){vv.pause();vv.removeAttribute('src');vv.load();vm.classList.remove('open');vm.setAttribute('aria-hidden','true')}
+$('#vmX').onclick=stop;vm.addEventListener('click',e=>{if(e.target===vm)stop()});
+const menu=$('#menu');const openM=o=>{menu.classList.toggle('open',o);menu.setAttribute('aria-hidden',!o)};
 $('#menuBtn').onclick=()=>openM(true);$('#menuX').onclick=()=>openM(false);
 menu.addEventListener('click',e=>{if(e.target===menu)openM(false)});
-menu.querySelectorAll('[data-m]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.f){cat=a.dataset.f;render()}openM(false)}));
-document.addEventListener('keydown',e=>{if(e.key==='Escape')openM(false)});
+menu.querySelectorAll('[data-m]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.ty){ft=a.dataset.ty;fm='all';render()}openM(false)}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){openM(false);stop()}});
 $('#langBtn').onclick=()=>{lang=lang==='fa'?'en':'fa';render()};
 render();
 </script>
+</body>
+</html>
