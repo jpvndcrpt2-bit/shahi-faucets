@@ -15,7 +15,7 @@
   --f-body:'Vazirmatn',system-ui,sans-serif; --f-lat:'Jost','Vazirmatn',sans-serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}body{overflow-x:clip}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.85;margin:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1180px;margin:0 auto}
 h1,h2,h3{margin:0;font-weight:800;line-height:1.35;text-wrap:balance}
