@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>شیرآلات شاهی | Shahi Faucets</title>
-<meta name="description" content="شیرآلات شاهی؛ ست کامل شیر روشویی، ظرفشویی، توالت و حمام در پنج مدل کارون، نگین، دنیل، برف و فلت. تهران، شریف‌آباد، شهرک صنعتی شنزار.">
+<meta name="description" content="شیرآلات شاهی؛ ست کامل شیر روشویی، ظرفشویی، توالت و حمام در ۱۴ مدل، به‌علاوهٔ سینک، شیلنگ توالت و علم دوش. تهران، شریف‌آباد، شهرک صنعتی شنزار.">
 <link rel="icon" href="img/favicon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&family=Jost:wght@400;500;600&display=swap">
 <style>
@@ -67,7 +67,7 @@ section{padding-block:80px 0}
 .tile:nth-child(2){transform:translateY(34px)}
 .tile img{width:100%;height:100%;object-fit:cover;display:block}
 /* collections */
-.cols{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
 .col{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;text-align:start;padding:0;font:inherit;color:inherit;display:flex;flex-direction:column}
 .col .im{aspect-ratio:4/5;overflow:hidden}
 .col .im img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
@@ -141,10 +141,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .vm.open{display:flex}
 .vm video{max-height:88vh;max-width:100%;aspect-ratio:9/16;border-radius:12px;background:#000}
 .vm .rb{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));inset-inline-end:16px}
-@media(max-width:980px){.cols{grid-template-columns:repeat(3,1fr)}}
+
 @media(max-width:760px){
   .hero{padding-block:104px 60px;min-height:0}.hero .in{grid-template-columns:1fr}.about{grid-template-columns:1fr}
   .brand b{font-size:21px}.brand img{width:46px;height:46px}.menu .art{display:none}.tile:nth-child(2){transform:none}
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.chips::-webkit-scrollbar{display:none}.chips button{flex:none}
   .cols{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.vgrid{grid-template-columns:repeat(2,1fr);gap:12px}
   .card .body{padding:10px 11px 12px}.card h3{font-size:14.5px}
 }
@@ -179,7 +180,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <a href="#top" data-m data-t="m0"></a>
     <a href="#models" data-m data-t="m1"></a>
     <a href="#catalog" data-m data-t="m2"></a>
-    <a class="sub" href="#catalog" data-m data-ty="basin" data-t="basin"></a><a class="sub" href="#catalog" data-m data-ty="sink" data-t="sink"></a><a class="sub" href="#catalog" data-m data-ty="toilet" data-t="toilet"></a><a class="sub" href="#catalog" data-m data-ty="bath" data-t="bath"></a><a class="sub" href="#catalog" data-m data-ty="soon" data-t="soon"></a>
+    <a class="sub" href="#catalog" data-m data-ty="basin" data-t="basin"></a><a class="sub" href="#catalog" data-m data-ty="sink" data-t="sink"></a><a class="sub" href="#catalog" data-m data-ty="toilet" data-t="toilet"></a><a class="sub" href="#catalog" data-m data-ty="bath" data-t="bath"></a><a class="sub" href="#catalog" data-m data-ty="sinkm" data-t="sinkm"></a><a class="sub" href="#catalog" data-m data-ty="hose" data-t="hose"></a><a class="sub" href="#catalog" data-m data-ty="shower" data-t="shower"></a><a class="sub" href="#catalog" data-m data-ty="soon" data-t="soon"></a>
     <a href="#videos" data-m data-t="m3"></a>
     <a href="#about" data-m data-t="m4"></a><a href="#order" data-m data-t="m5"></a>
   </div>
@@ -245,14 +246,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <script>
 const MODELS=[
- {id:'karoon',fa:'کارون',en:'Karoon',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'کلاسیک و منحنی',den:'Classic, softly curved'},
- {id:'negin',fa:'نگین',en:'Negin',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'دستهٔ گنبدی، لوکس',den:'Dome handle, luxurious'},
+ {id:'karoon',fa:'کارون',en:'Karoon',cfa:'کروم و ۵ رنگ‌بندی',cen:'Chrome + 5 finishes',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'کلاسیک و منحنی',den:'Classic, softly curved'},
+ {id:'negin',fa:'نگین',en:'Negin',cfa:'کروم و ۵ رنگ‌بندی',cen:'Chrome + 5 finishes',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'دستهٔ گنبدی، لوکس',den:'Dome handle, luxurious'},
  {id:'daniel',fa:'دنیل',en:'Daniel',cfa:'مشکی مات',cen:'Matte black',sw:'linear-gradient(135deg,#55575c,#1c1d20 60%,#0b0b0c)',dfa:'مدرن با خطوط صاف',den:'Modern, clean lines'},
  {id:'barf',fa:'برف',en:'Barf',cfa:'سفید و کروم',cen:'White & chrome',sw:'linear-gradient(135deg,#ffffff,#eceff1 55%,#b9c3c8)',dfa:'روشن و مینیمال',den:'Bright and minimal'},
- {id:'flat',fa:'فلت',en:'Flat',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'زاویه‌دار و هندسی',den:'Angular and geometric'}
+ {id:'flat',fa:'فلت',en:'Flat',cfa:'کروم و ۵ رنگ‌بندی',cen:'Chrome + 5 finishes',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'زاویه‌دار و هندسی',den:'Angular and geometric'},
+ {id:'spain',fa:'اسپانیا',en:'Spain',cfa:'کروم و ۵ رنگ‌بندی',cen:'Chrome + 5 finishes',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'علم صدفی، کاربردی',den:'Shell spout, practical'},
+ {id:'roham',fa:'رهام',en:'Roham',cfa:'کروم و ۵ رنگ‌بندی',cen:'Chrome + 5 finishes',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'منحنی با دستهٔ لاله',den:'Curved, tulip handle'},
+ {id:'helen',fa:'هلن',en:'Helen',cfa:'کروم و ۵ رنگ‌بندی',cen:'Chrome + 5 finishes',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'کلاسیک و وینتیج',den:'Classic and vintage'},
+ {id:'florance',fa:'فلورانس',en:'Florance',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'لوکس به سبک ایتالیایی',den:'Italian-style luxury'},
+ {id:'hamon',fa:'هامون',en:'Hamon',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'کلاسیک با دستهٔ نگین‌دار',den:'Classic, jewel handle'},
+ {id:'aras',fa:'ارس',en:'Aras',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'اصیل و نوستالژیک',den:'Traditional and nostalgic'},
+ {id:'tenso',fa:'تنسو',en:'Tenso',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'مینیمال و مدرن',den:'Minimal and modern'},
+ {id:'arvand',fa:'اروند',en:'Arvand',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'علم بلند، سبک و دلباز',den:'Tall spout, light and airy'},
+ {id:'sami',fa:'سامی',en:'Sami',cfa:'کروم براق',cen:'Polished chrome',sw:'linear-gradient(135deg,#f4f8fa,#aebcc3 55%,#5d6e76)',dfa:'ساده با ۵ مدل دسته',den:'Simple, 5 handle options'}
 ];
 const TYPES=[{id:'basin',fa:'شیر روشویی',en:'Basin mixer'},{id:'sink',fa:'شیر ظرفشویی',en:'Kitchen mixer'},{id:'toilet',fa:'شیر توالت',en:'Toilet mixer'},{id:'bath',fa:'شیر حمام',en:'Bath mixer'}];
-const P=[];MODELS.forEach(m=>TYPES.forEach(t=>P.push({m,t,id:m.id+'-'+t.id})));
+const TALL={id:'tall',fa:'شیر روشویی پایه‌بلند',en:'Tall basin mixer'};
+const P=[];MODELS.forEach(m=>{TYPES.forEach(t=>{P.push({m,t,id:m.id+'-'+t.id,room:1});if(t.id==='basin'&&['helen','florance','aras'].includes(m.id))P.push({m,t:TALL,id:m.id+'-tall',room:0})})});
+const HO=[['24-0','kh202','طلایی','Gold'],['24-1','kh303','سفید، اتصالات طلایی','White, gold fittings'],['24-2','kh302','سفید، سری طلایی','White, gold ends'],['24-3','kh302','استیل مات','Brushed steel'],['26-0','kh102','کروم','Chrome'],['26-1','kh201','طلایی مات','Matte gold'],['26-2','kh301','سفید','White'],['26-3','kh109','کروم','Chrome'],['28-0','kh107','کروم','Chrome'],['28-1','kh108','کروم','Chrome'],['28-2','kh306','سفید','White'],['28-3','kh106','کروم','Chrome'],['30-0','kh103','کروم','Chrome'],['30-1','kh305','سفید','White'],['30-2','kh104','کروم','Chrome'],['30-3','kh105','کروم','Chrome'],['32-0','kh103','طلایی','Gold'],['32-1','kh305','سفید','White'],['32-2','kh104','طلایی','Gold']];
+const SH=[['33-0','ks102',0],['33-1','ks103',0],['34-0','',1],['34-1','',2],['35-0','ks110',0],['35-1','ks111',0],['36-0','ks108',0],['36-1','ks107',0],['37-0','ks104',0],['37-1','ks108',0],['38-0','ks115',0],['38-1','ks112',0],['39-0','ks113',0],['39-1','ks114',0],['40-0','ks113',1],['40-1','ks114',3],['41-0','ks106',0],['41-1','ks105',0]];
+const SHN=[['علم دوش','Shower column'],['ست دوش میله‌ای','Slide-bar shower set'],['علم دوش طلایی','Gold shower column'],['ست دوش میله‌ای سفید','White slide-bar shower set']];
+const ACC=[
+ {c:'sinkm',img:'img/acc/sink-shower1.webp',fa:'سینک شاوری تک‌منظوره',en:'Pull-down sink mixer',mfa:'کروم و ۵ رنگ‌بندی',men:'Chrome + 5 finishes'},
+ {c:'sinkm',img:'img/acc/sink-shower2.webp',fa:'سینک شاوری دومنظوره',en:'Dual pull-down sink mixer',mfa:'کروم و ۵ رنگ‌بندی',men:'Chrome + 5 finishes'},
+ {c:'sinkm',img:'img/acc/sink-wall.webp',fa:'سینک دیواری اهرمی',en:'Wall-mounted sink mixer',mfa:'کروم و ۵ رنگ‌بندی',men:'Chrome + 5 finishes'},
+ ...HO.map(([k,c,f,e])=>({c:'hose',img:`img/acc/hose-${k}.webp`,fa:'شیلنگ توالت '+c.toUpperCase(),en:'Toilet hose '+c.toUpperCase(),mfa:f,men:e})),
+ ...SH.map(([k,c,n])=>({c:'shower',img:`img/acc/shower-${k}.webp`,fa:SHN[n][0]+(c?' '+c.toUpperCase():''),en:SHN[n][1]+(c?' '+c.toUpperCase():''),mfa:c?'کد '+c.toUpperCase():'علم دوش',men:c?'Code '+c.toUpperCase():'Shower'}))
+];
 const SOON=[
  {img:'img/p4.jpg',fa:'شیر ظرفشویی طلایی',en:'Gold kitchen mixer',mfa:'رنگ طلایی',men:'Gold finish'},
  {img:'img/p5.jpg',fa:'دوش سقفی بارانی',en:'Rain shower',mfa:'کروم',men:'Chrome'},
@@ -265,6 +286,15 @@ const VIDS=[
  {f:'Shahi-Reel-Daniel',c:'products',fa:'ست کامل مدل دنیل',en:'Daniel full set'},
  {f:'Shahi-Reel-Barf',c:'products',fa:'ست کامل مدل برف',en:'Barf full set'},
  {f:'Shahi-Reel-Flat',c:'products',fa:'ست کامل مدل فلت',en:'Flat full set'},
+ {f:'Shahi-Reel-Spain',c:'products',fa:'ست کامل مدل اسپانیا',en:'Spain full set'},
+ {f:'Shahi-Reel-Roham',c:'products',fa:'ست کامل مدل رهام',en:'Roham full set'},
+ {f:'Shahi-Reel-Helen',c:'products',fa:'ست کامل مدل هلن',en:'Helen full set'},
+ {f:'Shahi-Reel-Florance',c:'products',fa:'ست کامل مدل فلورانس',en:'Florance full set'},
+ {f:'Shahi-Reel-Hamon',c:'products',fa:'ست کامل مدل هامون',en:'Hamon full set'},
+ {f:'Shahi-Reel-Aras',c:'products',fa:'ست کامل مدل ارس',en:'Aras full set'},
+ {f:'Shahi-Reel-Tenso',c:'products',fa:'ست کامل مدل تنسو',en:'Tenso full set'},
+ {f:'Shahi-Reel-Arvand',c:'products',fa:'ست کامل مدل اروند',en:'Arvand full set'},
+ {f:'Shahi-Reel-Sami',c:'products',fa:'ست کامل مدل سامی',en:'Sami full set'},
  {f:'Reel01-Quality-Checklist',c:'edu',fa:'قبل از خرید شیرآلات این ۵ مورد را چک کنید',en:'5 checks before buying a faucet'},
  {f:'Reel04-Low-Pressure-Aerator',c:'edu',fa:'فشار آب کم شده؟ سرشیر را تمیز کنید',en:'Low water pressure? Clean the aerator'},
  {f:'Reel05-Spout-Leak-Oring',c:'edu',fa:'آب از زیر علمک ظرفشویی می‌آید؟',en:'Leak under the kitchen spout?'},
@@ -274,30 +304,30 @@ const VIDS=[
 ];
 const T={
  fa:{brand:'شیرآلات شاهی',tag:'شکوه در جزئیات',hk:'تولیدکنندهٔ شیرآلات ساختمانی · تهران',h1:'شکوه در <em>جزئیات</em>',
-  sub:'پنج مدل با ست کامل شیر روشویی، ظرفشویی، توالت و حمام. مدل و رنگ را انتخاب کنید و برای قیمت و سفارش در واتساب پیام بدهید.',
+  sub:'۱۴ مدل با ست کامل شیر روشویی، ظرفشویی، توالت و حمام، به‌علاوهٔ سینک، شیلنگ توالت و علم دوش. مدل و رنگ را انتخاب کنید و برای قیمت و سفارش در واتساب پیام بدهید.',
   cta1:'مشاهده محصولات',cta2:'ویدیوها',m0:'صفحه اصلی',m1:'مدل‌ها',m2:'محصولات',m3:'ویدیوها',m4:'درباره ما',m5:'سفارش و تماس',
   k1:'دربارهٔ شیرآلات شاهی',aH:'یک ست، یک طراحی، برای همهٔ خانه',aP:'شیرآلات شاهی در شهرک صنعتی شنزار تهران فعالیت می‌کند. هر مدل ما یک ست کامل است: شیر روشویی، ظرفشویی، توالت و حمام با یک طراحی و یک رنگ، تا سرویس بهداشتی، حمام و آشپزخانه با هم هماهنگ باشند.',pdf:'دانلود کاتالوگ PDF',
-  k2:'مدل‌ها',mH:'پنج مدل، پنج سلیقه',mP:'روی هر مدل بزنید تا همهٔ اجزای ستش را ببینید.',
-  k3:'کاتالوگ',catH:'محصولات',lm:'مدل:',lt:'نوع:',allM:'همه مدل‌ها',all:'همه',basin:'روشویی',sink:'ظرفشویی',toilet:'توالت',bath:'حمام',soon:'به‌زودی',
-  hint:'نشانگر را روی عکس ببرید (یا لمس کنید) تا شیر را در فضای واقعی ببینید.',hintSoon:'این محصولات به‌زودی به سبد شاهی اضافه می‌شوند. برای اطلاع از موجودی پیام بدهید.',
-  set:'ست',ask:'استعلام قیمت',notify:'خبرم کنید',soonB:'به‌زودی',dlP:'کاتالوگ کامل پنج مدل را دانلود کنید و برای همکار یا مشتری‌تان بفرستید.',
+  k2:'مدل‌ها',mH:'۱۴ مدل، برای هر سلیقه',mP:'روی هر مدل بزنید تا همهٔ اجزای ستش را ببینید.',
+  k3:'کاتالوگ',catH:'محصولات',lm:'مدل:',lt:'نوع:',allM:'همه مدل‌ها',all:'همه',basin:'روشویی',sink:'ظرفشویی',toilet:'توالت',bath:'حمام',soon:'به‌زودی',tall:'روشویی پایه‌بلند',sinkm:'سینک',hose:'شیلنگ توالت',shower:'علم دوش',
+  hint:'نشانگر را روی عکس ببرید (یا لمس کنید) تا شیر را در فضای واقعی ببینید.',hintSoon:'این محصولات به‌زودی به سبد شاهی اضافه می‌شوند. برای اطلاع از موجودی پیام بدهید.',hintAcc:'برای قیمت، رنگ‌بندی و موجودی، کد محصول را در واتساب بفرستید.',
+  set:'ست',ask:'استعلام قیمت',notify:'خبرم کنید',soonB:'به‌زودی',dlP:'کاتالوگ کامل محصولات شاهی را دانلود کنید و برای همکار یا مشتری‌تان بفرستید.',
   k4:'ویدیوها',vH:'ویدیوهای شاهی',allV:'همه',products:'محصولات',edu:'آموزشی',intro:'معرفی و مقایسه',
   k5:'چرا شاهی',sH:'خرید مستقیم از کارخانه',
-  s1a:'۵ مدل',s1b:'کارون، نگین، دنیل، برف و فلت',s2a:'ست کامل',s2b:'روشویی، ظرفشویی، توالت و حمام با یک طراحی',s3a:'مستقیم از کارخانه',s3b:'تهران، شریف‌آباد، شهرک صنعتی شنزار',s4a:'مشاورهٔ انتخاب',s4b:'عکس فضایتان را بفرستید تا مدل مناسب را پیشنهاد بدهیم',
+  s1a:'۱۴ مدل',s1b:'از کلاسیک و وینتیج تا مینیمال و مدرن، به‌علاوهٔ ست اقتصادی تالیا',s2a:'ست کامل',s2b:'روشویی، ظرفشویی، توالت و حمام با یک طراحی',s3a:'مستقیم از کارخانه',s3b:'تهران، شریف‌آباد، شهرک صنعتی شنزار',s4a:'مشاورهٔ انتخاب',s4b:'عکس فضایتان را بفرستید تا مدل مناسب را پیشنهاد بدهیم',
   ctaH:'برای قیمت و ثبت سفارش',ctaP:'در واتساب پیام بدهید یا تماس بگیرید. مدل و رنگ مورد نظرتان را بگویید.',addr:'آدرس: تهران، شریف‌آباد، شهرک صنعتی شنزار',ctaB:'پیام در واتساب',call:'تماس تلفنی',
   foot1:'شیرآلات شاهی · تهران، شریف‌آباد، شهرک صنعتی شنزار',foot2:'۰۹۱۲۸۷۰۳۷۴۴',
   wa:'سلام، قیمت این محصول را می‌خواهم: ',waS:'سلام، لطفاً وقتی این محصول موجود شد خبرم کنید: ',waG:'سلام، دربارهٔ شیرآلات شاهی سؤال دارم.',lb:'EN',model:'مدل'},
  en:{brand:'Shahi Faucets',tag:'Glory in the details',hk:'Building faucet manufacturer · Tehran',h1:'Glory in the <em>details</em>',
-  sub:'Five models, each a full set of basin, kitchen, toilet and bath mixers. Pick a model and finish, then message us on WhatsApp for prices and orders.',
+  sub:'14 models, each a full set of basin, kitchen, toilet and bath mixers, plus sink mixers, toilet hoses and shower columns. Pick a model and finish, then message us on WhatsApp for prices and orders.',
   cta1:'View products',cta2:'Videos',m0:'Home',m1:'Models',m2:'Products',m3:'Videos',m4:'About',m5:'Order & contact',
   k1:'About Shahi',aH:'One set, one design, for the whole home',aP:'Shahi Faucets is based in Shenzar Industrial Town, Tehran. Every model is a full set: basin, kitchen, toilet and bath mixers in one design and one finish, so your WC, bathroom and kitchen match.',pdf:'Download catalog PDF',
-  k2:'Models',mH:'Five models, five styles',mP:'Tap a model to see every piece of its set.',
-  k3:'Catalog',catH:'Products',lm:'Model:',lt:'Type:',allM:'All models',all:'All',basin:'Basin',sink:'Kitchen',toilet:'Toilet',bath:'Bath',soon:'Coming soon',
-  hint:'Hover (or tap) a picture to see the faucet installed in a real room.',hintSoon:'These products are coming soon to Shahi. Message us to hear when they are available.',
-  set:'set',ask:'Ask for price',notify:'Notify me',soonB:'Coming soon',dlP:'Download the full catalog of all five models to share with a colleague or client.',
+  k2:'Models',mH:'14 models for every taste',mP:'Tap a model to see every piece of its set.',
+  k3:'Catalog',catH:'Products',lm:'Model:',lt:'Type:',allM:'All models',all:'All',basin:'Basin',sink:'Kitchen',toilet:'Toilet',bath:'Bath',soon:'Coming soon',tall:'Tall basin',sinkm:'Sink mixers',hose:'Toilet hoses',shower:'Shower columns',
+  hint:'Hover (or tap) a picture to see the faucet installed in a real room.',hintSoon:'These products are coming soon to Shahi. Message us to hear when they are available.',hintAcc:'Send us the product code on WhatsApp for price, finishes and stock.',
+  set:'set',ask:'Ask for price',notify:'Notify me',soonB:'Coming soon',dlP:'Download the full Shahi product catalog to share with a colleague or client.',
   k4:'Videos',vH:'Shahi videos',allV:'All',products:'Products',edu:'Tutorials',intro:'Intro & comparison',
   k5:'Why Shahi',sH:'Buy direct from the factory',
-  s1a:'5 models',s1b:'Karoon, Negin, Daniel, Barf and Flat',s2a:'Full sets',s2b:'Basin, kitchen, toilet and bath in one design',s3a:'Factory direct',s3b:'Shenzar Industrial Town, Sharif Abad, Tehran',s4a:'Help choosing',s4b:'Send a photo of your space and we will suggest a model',
+  s1a:'14 models',s1b:'From classic and vintage to minimal and modern, plus the Talia economy set',s2a:'Full sets',s2b:'Basin, kitchen, toilet and bath in one design',s3a:'Factory direct',s3b:'Shenzar Industrial Town, Sharif Abad, Tehran',s4a:'Help choosing',s4b:'Send a photo of your space and we will suggest a model',
   ctaH:'Prices and orders',ctaP:'Message us on WhatsApp or call. Tell us the model and finish you want.',addr:'Address: Shenzar Industrial Town, Sharif Abad, Tehran',ctaB:'Message on WhatsApp',call:'Call us',
   foot1:'Shahi Faucets · Shenzar Industrial Town, Sharif Abad, Tehran',foot2:'+98 912 870 3744',
   wa:'Hello, I would like the price of: ',waS:'Hello, please let me know when this is available: ',waG:'Hello, I have a question about Shahi faucets.',lb:'FA',model:'model'}
@@ -319,18 +349,24 @@ function render(){
   // models
   const c=$('#cols');c.innerHTML='';MODELS.forEach(m=>{const b=document.createElement('button');b.className='col';b.setAttribute('aria-pressed',fm===m.id);
     b.innerHTML=`<div class="im"><img src="img/gallery/${m.id}-basin.webp" alt="" loading="lazy"></div><div class="b"><h3>${t.model==='مدل'?'مدل '+m.fa:m.en}</h3><div class="sw"><i style="background:${m.sw}"></i>${lang==='fa'?m.cfa:m.cen}</div><div class="sw">${lang==='fa'?m.dfa:m.den}</div></div>`;
-    b.onclick=()=>{fm=fm===m.id?'all':m.id;if(ft==='soon')ft='all';render();$('#catalog').scrollIntoView()};c.appendChild(b)});
+    b.onclick=()=>{fm=fm===m.id?'all':m.id;if(['soon','sinkm','hose','shower'].includes(ft))ft='all';render();$('#catalog').scrollIntoView()};c.appendChild(b)});
   // chips
-  chips($('#chipsM'),[['all',t.allM],...MODELS.map(m=>[m.id,m[lang]])],fm,k=>{fm=k;if(ft==='soon')ft='all';render()},t.lm);
-  chips($('#chipsT'),[['all',t.all],...TYPES.map(x=>[x.id,t[x.id]]),['soon',t.soon,'soon']],ft,k=>{ft=k;if(k==='soon')fm='all';render()},t.lt);
-  $('#hint').textContent=ft==='soon'?t.hintSoon:t.hint;
+  chips($('#chipsM'),[['all',t.allM],...MODELS.map(m=>[m.id,m[lang]])],fm,k=>{fm=k;if(['soon','sinkm','hose','shower'].includes(ft))ft='all';render()},t.lm);
+  chips($('#chipsT'),[['all',t.all],...TYPES.map(x=>[x.id,t[x.id]]),['tall',t.tall],['sinkm',t.sinkm],['hose',t.hose],['shower',t.shower],['soon',t.soon,'soon']],ft,k=>{ft=k;if(['soon','sinkm','hose','shower'].includes(k))fm='all';render()},t.lt);
+  $('#hint').textContent=ft==='soon'?t.hintSoon:(['sinkm','hose','shower'].includes(ft)?t.hintAcc:t.hint);
   // grid
   const g=$('#grid');g.innerHTML='';
   if(ft==='soon'||(ft==='all'&&fm==='all')){}
-  if(ft!=='soon'){
+  const ACCK=['sinkm','hose','shower'];
+  if(ft!=='soon'&&!ACCK.includes(ft)){
     P.filter(p=>(fm==='all'||p.m.id===fm)&&(ft==='all'||p.t.id===ft)).forEach(p=>{
       const el=document.createElement('article');el.className='card';const n=pname(p);
-      el.innerHTML=`<div class="img" tabindex="0"><img class="cut" src="img/products/${p.id}.webp" alt="${n}" loading="lazy"><img class="room" src="img/gallery/${p.id}.webp" alt="" loading="lazy"></div><div class="body"><h3>${n}</h3><div class="meta"><i style="background:${p.m.sw}"></i>${lang==='fa'?p.m.cfa:p.m.cen} · ${t.set} ${p.m[lang]}</div><div class="row"><a class="order" target="_blank" rel="noopener" href="${wa(t.wa+n+' ('+(lang==='fa'?p.m.cfa:p.m.cen)+')')}">${t.ask}</a></div></div>`;
+      el.innerHTML=`<div class="img" tabindex="0"><img class="cut" src="img/products/${p.id}.webp" alt="${n}" loading="lazy">${p.room?`<img class="room" src="img/gallery/${p.id}.webp" alt="" loading="lazy">`:''}</div><div class="body"><h3>${n}</h3><div class="meta"><i style="background:${p.m.sw}"></i>${lang==='fa'?p.m.cfa:p.m.cen} · ${t.set} ${p.m[lang]}</div><div class="row"><a class="order" target="_blank" rel="noopener" href="${wa(t.wa+n+' ('+(lang==='fa'?p.m.cfa:p.m.cen)+')')}">${t.ask}</a></div></div>`;
+      g.appendChild(el)});
+  }
+  if(ACCK.includes(ft)||(ft==='all'&&fm==='all')){
+    ACC.filter(a=>ft==='all'||a.c===ft).forEach(a=>{const el=document.createElement('article');el.className='card';
+      el.innerHTML=`<div class="img"><img class="cut" src="${a.img}" alt="${a[lang]}" loading="lazy"></div><div class="body"><h3>${a[lang]}</h3><div class="meta">${lang==='fa'?a.mfa:a.men}</div><div class="row"><a class="order" target="_blank" rel="noopener" href="${wa(t.wa+a[lang])}">${t.ask}</a></div></div>`;
       g.appendChild(el)});
   }
   if(ft==='soon'||(ft==='all'&&fm==='all')){
